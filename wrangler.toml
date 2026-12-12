@@ -1,0 +1,11 @@
+name = "am-render-worker"
+main = "src/worker.js"
+compatibility_date = "2026-04-15"
+compatibility_flags = [ "nodejs_compat" ]
+
+# Ganti dengan Account ID milikmu
+account_id = "e45a87d5a0cd821e1e7ed4672503708c"
+
+# Binding untuk Browser Rendering API
+[browser]
+binding = "MYBROWSER"
